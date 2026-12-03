@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#064b3b">
+  <meta name="description" content="Checklist interativo de estudos para o ENEM 2027.">
+  <title>Checklist ENEM 2027 • Plataforma Assaad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="./images/img/favicon.png">
+</head>
+<body>
+  <header class="top">
+    <div class="topin">
+      <div class="brand">
+        <div class="brandmark" aria-hidden="true">✦</div>
+        <div class="brandtext"><strong>PLATAFORMA ASSAAD</strong><small>✧ Material de estudos</small></div>
+        <span class="pill">🎓 EDIÇÃO 2027</span>
+      </div>
+      <div class="hero">
+        <div class="eyebrow">✦ SEU GUIA DE PREPARAÇÃO ✦</div>
+        <h1>Checklist <span>ENEM 2027</span></h1>
+        <p>Organize seus estudos, marque cada conteúdo e acompanhe sua evolução.</p>
+      </div>
+      <div class="overview">
+        <div class="overview-title"><span class="overview-icon">📈</span><div><strong>Seu progresso geral</strong><small>Todos os conteúdos de todas as matérias</small></div></div>
+        <div class="track"><i id="globalBar"></i></div>
+        <div class="right"><span class="num" id="globalCount">0 / 0</span><span class="pct" id="globalPct">0% concluído</span></div>
+      </div>
+    </div>
+  </header>
+  <div class="tools">
+    <label class="search"><span aria-hidden="true">🔎</span><input id="search" type="search" placeholder="Buscar em todas as matérias..." autocomplete="off"></label>
+    <div class="filtergroup" aria-label="Filtrar conteúdos">
+      <button class="filter active" data-filter="all">☷ <span>Todos</span></button>
+      <button class="filter" data-filter="pending">◷ <span>Pendentes</span></button>
+      <button class="filter" data-filter="done">✓ <span>Concluídos</span></button>
+    </div>
+    <button class="action" id="expand">▤ <span>Expandir módulos</span></button>
+    <button class="action danger" id="reset">↺ <span>Limpar progresso</span></button>
+  </div>
+  <div class="layout">
+    <aside class="side">
+      <div class="side-title"><span>📚</span><div><h3>Área de estudos</h3><small>Selecione uma matéria</small></div></div>
+      <nav class="nav" id="nav" aria-label="Abas de matérias"></nav>
+      <div class="side-note"><span>💡</span><p>Seu progresso é salvo automaticamente neste navegador.</p></div>
+    </aside>
+    <main class="content" id="content" aria-live="polite"></main>
+  </div>
+  <footer class="footer"><span>✦</span> Checklist ENEM 2027 · Plataforma Assaad <span>✦</span><small>Seu progresso fica salvo neste dispositivo.</small></footer>
+  <div class="toast" id="toast" role="status">✓ Progresso salvo!</div>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+  <script async defer src="https://apis.google.com/js/api.js" onload="onGooglePickerLoad()"></script>
+  <script async defer src="https://accounts.google.com/gsi/client" onload="onGoogleIdentityLoad()"></script>
+</body>
+</html>
